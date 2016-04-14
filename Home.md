@@ -1,5 +1,5 @@
 Welcome to the text_sequence_diagram wiki!
 
-![main_ui](./img/index.png)
+![main_ui](https://github.com/echoma/text_sequence_diagram/wiki/img/index.png)
 
-![render_ui](./img/render.png)
+![render_ui](https://github.com/echoma/text_sequence_diagram/wiki/img/render.png)
