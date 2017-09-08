@@ -1,5 +1,13 @@
 # Download executable package:
 
+> Important:
+> I'm encounting some problems on uploading packages using git-lfs.
+> Currently, all packages download url are broken.
+
+> 重要：
+> 我在使用git-lfs上传软件包的过程中碰到了些棘手的问题。
+> 目前所有包的下载链接都是不能用的。
+
 ## Latest Version
 
 Download, unpack, and execute `nw.exe` or `run.sh`.
