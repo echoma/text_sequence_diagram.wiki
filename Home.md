@@ -10,6 +10,4 @@ Welcome to the text_sequence_diagram wiki!
 
 * Advanced Syntax on Kubuntu17.04
 
-![adv](https://github.com/echoma/text_sequence_diagram/wiki/img/adv.png)
-
-![adv](img/adv.png)
+![adv](https://raw.githubusercontent.com/wiki/echoma/text_sequence_diagram/img/adv.png)
