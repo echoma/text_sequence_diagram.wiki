@@ -2,12 +2,12 @@ Welcome to the text_sequence_diagram wiki!
 
 * Main Text Area on Windows7
 
-![main_ui](https://github.com/echoma/text_sequence_diagram/wiki/img/index.png)
+![main_ui](https://media.githubusercontent.com/media/echoma/lfs/master/text_sequence_diagram/img/adv.png)
 
 * Render View on Windows7
 
-![render_ui](https://github.com/echoma/text_sequence_diagram/wiki/img/render.png)
+![render_ui](https://media.githubusercontent.com/media/echoma/lfs/master/text_sequence_diagram/img/index.png)
 
 * Advanced Syntax on Kubuntu17.04
 
-![adv](https://raw.githubusercontent.com/wiki/echoma/text_sequence_diagram/img/adv.png)
+![adv](https://media.githubusercontent.com/media/echoma/lfs/master/text_sequence_diagram/img/render.png)
